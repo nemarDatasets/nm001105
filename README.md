@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001105-blue)](https://doi.org/10.82901/nemar.nm001105)
+
 # Electromyographic typing gesture classification dataset for neurotechnological human-machine interfaces
 
 ## Overview
