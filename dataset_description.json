@@ -1,0 +1,36 @@
+{
+  "Name": "Electromyographic typing gesture classification dataset for neurotechnological human-machine interfaces",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Jonathan Eby",
+    "Moshe Beutel",
+    "David Koivisto",
+    "Idan Achituve",
+    "Ethan Fetaya",
+    "José Zariffa"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "The protocol was approved by the University Health Network Research Ethics Board (21-6137). Participants were recruited via study advertisements, and all provided written informed consent for the study procedures as well as for inclusion of the de-identified data in a public repository."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5683/sp3/kv65vi",
+    "https://doi.org/10.1038/s41597-025-04763-w"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5683/sp3/kv65vi",
+      "DOI": "10.5683/sp3/kv65vi"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

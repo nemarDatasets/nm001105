@@ -1,0 +1,51 @@
+onset	duration	trial_type	target_key	lag_s	alignment_error	alignment_warning	used
+0.000000	19.072000	key_R	R	-0.9135	0.1445	n/a	Yes
+19.072000	19.456000	key_R	R	-0.9955	0.1075	n/a	Yes
+38.528000	18.688000	key_U	U	-0.287	0.1195	n/a	Yes
+57.216000	21.504000	key_U	U	-0.925	0.3905	n/a	Yes
+78.720000	21.376000	key_P	P	-0.5935	0.1625	Non perfect keylog	Yes
+100.096000	19.072000	key_P	P	-1.0	0.181	n/a	Yes
+119.168000	16.704000	key_M	M	-0.1925	0.049	n/a	Yes
+135.872000	16.832000	key_M	M	-0.6565	0.084	n/a	Yes
+152.704000	16.576000	key_X	X	-0.7885	0.1475	n/a	Yes
+169.280000	16.832000	key_X	X	-0.9135	0.23	n/a	Yes
+186.112000	16.128000	key_H	H	-0.801	0.0435	n/a	Yes
+202.240000	16.512000	key_H	H	-0.8	0.066	n/a	Yes
+218.752000	15.680000	key_N	N	-0.5045	0.0995	n/a	Yes
+234.432000	17.216000	key_N	N	-0.9205	0.0755	n/a	Yes
+251.648000	17.152000	key_I	I	-0.1915	0.1545	n/a	Yes
+268.800000	16.192000	key_I	I	-0.6235	0.1525	n/a	Yes
+284.992000	16.256000	key_A	A	-1.0	0.194	n/a	Yes
+301.248000	17.536000	key_A	A	-0.8515	0.2495	n/a	Yes
+318.784000	15.232000	key_J	J	-0.2235	0.118	n/a	Yes
+334.016000	17.152000	key_J	J	-0.708	0.1385	n/a	Yes
+351.168000	16.320000	key_T	T	-0.3585	0.204	n/a	Yes
+367.488000	16.640000	key_T	T	-0.3335	0.1665	n/a	Yes
+384.128000	17.152000	key_Z	Z	-0.9185	0.1515	n/a	Yes
+401.280000	18.048000	key_Z	Z	-0.135	0.1995	n/a	Yes
+419.328000	17.664000	key_G	G	-0.795	0.3245	Insuficient signal detected (no peak higher than 2x stddev from mean)	Yes
+436.992000	17.984000	key_G	G	-0.1935	0.1145	n/a	Yes
+454.976000	17.408000	key_Y	Y	-0.1125	0.0925	n/a	Yes
+472.384000	15.936000	key_Y	Y	-0.9235	0.1225	n/a	Yes
+488.320000	17.088000	key_F	F	-0.291	0.507	Unable to properly align keylog and detected EMG peaks	Yes
+505.408000	16.896000	key_F	F	-0.712	0.0855	n/a	Yes
+522.304000	15.872000	key_W	W	-0.117	0.195	n/a	Yes
+538.176000	15.936000	key_W	W	-0.7495	0.0935	n/a	Yes
+554.112000	16.896000	key_C	C	-0.313	0.059	n/a	Yes
+571.008000	15.616000	key_C	C	-0.4385	0.0955	n/a	Yes
+586.624000	16.256000	key_K	K	-0.4945	0.169	n/a	Yes
+602.880000	16.128000	key_K	K	-0.1735	0.0535	n/a	Yes
+619.008000	15.040000	key_O	O	-0.4295	0.161	n/a	Yes
+634.048000	14.336000	key_O	O	-0.4075	0.0655	n/a	Yes
+648.384000	16.000000	key_V	V	-0.852	0.1295	n/a	Yes
+664.384000	15.744000	key_V	V	-0.16	0.078	n/a	Yes
+680.128000	16.192000	key_E	E	-0.466	0.1245	n/a	Yes
+696.320000	15.232000	key_E	E	-0.841	0.4875	Insuficient signal detected (no peak higher than 2x stddev from mean); Unable to properly align keylog and detected EMG peaks	Yes
+711.552000	16.064000	key_Q	Q	-0.207	0.1895	n/a	Yes
+727.616000	15.808000	key_Q	Q	-0.7205	0.166	n/a	Yes
+743.424000	15.360000	key_L	L	-0.464	0.1945	n/a	Yes
+758.784000	14.528000	key_L	L	0.022	0.0965	n/a	Yes
+773.312000	15.104000	key_D	D	-0.8995	0.1025	Insuficient signal detected (no peak higher than 2x stddev from mean)	Yes
+788.416000	15.424000	key_D	D	-0.359	0.2185	Insuficient signal detected (no peak higher than 2x stddev from mean)	Yes
+803.840000	15.488000	key_S	S	-0.9055	0.1045	n/a	Yes
+819.328000	15.104000	key_S	S	-0.11	0.124	n/a	Yes

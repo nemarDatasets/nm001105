@@ -1,0 +1,17 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+A-000	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-001	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-002	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-003	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-004	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-005	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-006	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-007	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-008	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-009	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-010	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-011	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-012	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-013	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-014	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a
+A-015	EMG	V	0.0	1000.0	ElectroMyoGram	2000.0	good	n/a

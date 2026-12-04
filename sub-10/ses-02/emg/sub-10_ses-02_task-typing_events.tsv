@@ -1,0 +1,53 @@
+onset	duration	trial_type	target_key	lag_s	alignment_error	alignment_warning	used
+0.000000	19.328000	key_C	C	-0.9285	0.121	n/a	Yes
+19.328000	18.048000	key_C	C	-0.646	0.153	n/a	Yes
+37.376000	15.936000	key_R	R	-0.6925	0.1475	n/a	Yes
+53.312000	16.960000	key_R	R	-0.5235	0.2745	n/a	Yes
+70.272000	15.744000	key_A	A	0.32	0.431	Unable to properly align keylog and detected EMG peaks	Yes
+86.016000	15.808000	key_A	A	-0.869	0.3815	n/a	Yes
+101.824000	15.808000	key_G	G	-0.3145	0.1375	n/a	Yes
+117.632000	15.168000	key_G	G	-0.483	0.114	n/a	Yes
+132.800000	15.168000	key_F	F	-0.4625	0.1635	n/a	Yes
+147.968000	14.784000	key_F	F	-0.8955	0.4435	Unable to properly align keylog and detected EMG peaks	Yes
+162.752000	16.192000	key_D	D	-0.472	0.113	n/a	Yes
+178.944000	15.488000	key_D	D	-0.9005	0.133	n/a	Yes
+194.432000	15.168000	key_B	B	-0.8615	0.0625	n/a	Yes
+209.600000	15.808000	key_B	B	-0.895	0.08	Less than 10 keypresses found	Yes
+225.408000	14.848000	key_Y	Y	-0.3095	0.122	n/a	Yes
+240.256000	14.464000	key_Y	Y	-0.239	0.0505	n/a	Yes
+254.720000	16.064000	key_K	K	-0.4485	0.0765	n/a	Yes
+270.784000	16.064000	key_K	K	-0.99	0.184	n/a	Yes
+286.848000	16.576000	key_P	P	-0.9235	0.278	n/a	Yes
+303.424000	17.152000	key_P	P	-0.3515	0.597	Unable to properly align keylog and detected EMG peaks	Yes
+320.576000	17.024000	key_O	O	-0.184	0.152	Less than 10 keypresses found	Yes
+337.600000	18.304000	key_O	O	-0.14	0.177	n/a	Yes
+355.904000	16.640000	key_Z	Z	0.837	0.2275	Insuficient signal detected (no peak higher than 2x stddev from mean)	Yes
+372.544000	16.768000	key_Z	Z	-0.172	0.2755	Non perfect keylog	Yes
+389.312000	17.024000	key_S	S	-0.0635	0.323	n/a	Yes
+406.336000	15.296000	key_S	S	-0.097	0.202	n/a	Yes
+421.632000	15.936000	key_U	U	-0.5915	0.166	n/a	Yes
+437.568000	15.040000	key_U	U	-0.673	0.0915	n/a	Yes
+452.608000	16.000000	key_L	L	-0.3175	0.1925	n/a	Yes
+468.608000	15.168000	key_L	L	-0.8465	0.239	n/a	Yes
+483.776000	15.232000	key_V	V	-0.4065	0.0745	n/a	Yes
+499.008000	17.152000	key_V	V	-0.488	0.095	n/a	Yes
+516.160000	20.160000	key_T	T	-0.241	0.2525	n/a	Yes
+536.320000	16.320000	key_T	T	-0.9425	0.1205	Non perfect keylog	Yes
+552.640000	21.888000	key_X	X	-0.507	0.185	n/a	Yes
+574.528000	14.848000	key_X	X	-0.7265	0.2065	Non perfect keylog	Yes
+589.376000	16.000000	key_I	I	-0.9525	0.131	n/a	Yes
+605.376000	14.272000	key_I	I	-0.715	0.16	n/a	Yes
+619.648000	15.552000	key_N	N	-0.1595	0.1375	n/a	Yes
+635.200000	15.936000	key_N	N	-0.6705	0.0975	n/a	Yes
+651.136000	16.192000	key_W	W	-0.148	0.3145	n/a	Yes
+667.328000	17.664000	key_W	W	-0.926	0.2485	n/a	Yes
+684.992000	14.976000	key_H	H	-0.2985	0.0905	n/a	Yes
+699.968000	14.848000	key_H	H	-0.713	0.0735	n/a	Yes
+714.816000	16.448000	key_E	E	-0.391	0.097	n/a	Yes
+731.264000	15.552000	key_E	E	-0.6305	0.1575	n/a	Yes
+746.816000	15.040000	key_J	J	-0.186	0.1085	n/a	Yes
+761.856000	15.040000	key_J	J	-0.913	0.328	n/a	Yes
+776.896000	15.680000	key_M	M	-0.658	0.0935	n/a	Yes
+792.576000	15.360000	key_M	M	-0.34	0.324	n/a	Yes
+807.936000	16.000000	key_Q	Q	-0.675	0.25	n/a	Yes
+823.936000	16.192000	key_Q	Q	-0.283	0.2065	n/a	Yes

@@ -1,0 +1,28 @@
+{
+  "TaskName": "typing",
+  "Manufacturer": "Intan Technologies",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 2000.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 756.5435,
+  "RecordingType": "continuous",
+  "EMGReference": "Bipolar differential pairs; ground electrode on right wrist styloid process",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "16 bipolar gel sEMG channels around bilateral forearms starting at extensor carpi radialis (8 clockwise right forearm, 8 counterclockwise left forearm); ground on right wrist styloid process.",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 16,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HighpassCutoff": 10,
+      "LowpassCutoff": 500
+    }
+  },
+  "ManufacturersModelName": "RHD2000 / C3313",
+  "TaskDescription": "QWERTY alphabetical keypress typing task with 5 thumb spacebar sync presses followed by 10 metronome-paced (75 bpm) target letter presses per segment (2 repetitions per letter per session). Source trial segments are concatenated chronologically per session with exact segment boundaries and lag metadata preserved in *_events.tsv.",
+  "InstitutionName": "KITE Research Institute, Toronto Rehabilitation Institute - University Health Network"
+}

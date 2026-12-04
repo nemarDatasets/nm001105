@@ -1,0 +1,29 @@
+{
+  "onset": {
+    "Description": "Trial segment onset in seconds from concatenated session start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial segment duration in seconds",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Target alphabetical keypress condition (key_A .. key_Z)"
+  },
+  "target_key": {
+    "Description": "Prompted alphabetical key character"
+  },
+  "lag_s": {
+    "Description": "Synchronization lag between keylogger and EMG peaks from source LAG_TIMINGS.csv",
+    "Units": "s"
+  },
+  "alignment_error": {
+    "Description": "Minimum spike-train synchronization error from source LAG_TIMINGS.csv"
+  },
+  "alignment_warning": {
+    "Description": "Source quality warning from Warnings.csv (or none)"
+  },
+  "used": {
+    "Description": "Whether the trial passed source keylog alignment checks (Yes/No)"
+  }
+}

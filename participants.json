@@ -1,0 +1,8 @@
+{
+  "source_id": {
+    "Description": "Original participant label in CleanData"
+  },
+  "sessions": {
+    "Description": "Number of recording sessions on separate days"
+  }
+}
