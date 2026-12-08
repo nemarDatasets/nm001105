@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electromyographic typing gesture classification dataset for neurotechnological human-machine interfaces",
-  "description": "This dataset contains 16-channel bilateral forearm surface electromyography (EMG) recordings from 19 healthy adults performing a 26-letter QWERTY keypress typing task across two separate days. It supports development and benchmarking of EMG-based typing gesture classification for neurotechnological human-machine interfaces. The data are a signal-identical BIDS conversion of the original release, with trial boundaries and synchronization metrics preserved in the event files.",
+  "description": "This dataset contains 16-channel bilateral forearm surface electromyography (EMG) recordings from 19 healthy adults performing a 26-letter QWERTY keypress typing task across two separate days. It supports gesture classification research for neurotechnological human-machine interfaces. The data are a signal-identical BIDS conversion of the original release, with trial boundaries and synchronization metrics preserved in the events files.",
   "methods_description": "Surface EMG was recorded at 2000 Hz with an Intan RHD2000 system and C3313 bipolar headstage (10-500 Hz hardware bandpass). Eight bipolar gel electrode pairs were placed around each forearm starting at the extensor carpi radialis, with a ground electrode on the right wrist styloid process. Trial recordings within each participant and session were concatenated into one continuous BDF file with trial segment events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
