@@ -6,6 +6,23 @@
   "methods_description": "Surface EMG was recorded at 2000 Hz with an Intan RHD2000 system and C3313 bipolar headstage (10-500 Hz hardware bandpass). Eight bipolar gel electrode pairs were placed around each forearm starting at the extensor carpi radialis, with a ground electrode on the right wrist styloid process. Trial recordings within each participant and session were concatenated into one continuous BDF file with trial segment events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "sizes": [
+    "2.5 GB (40 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "d9676b5bc1890b09680f63fd794cf3ba6b306d85815b07e9d57c5562a70ddb94",
   "authors": {
     "Jonathan Eby": {},
     "Moshe Beutel": {},
@@ -64,22 +81,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EMG Dataset",
-  "modalities": [
-    "emg"
-  ],
-  "sizes": [
-    "2.55 GB (40 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "d9676b5bc1890b09680f63fd794cf3ba6b306d85815b07e9d57c5562a70ddb94"
+  ]
 }
